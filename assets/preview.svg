@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340">
+  <rect width="880" height="340" rx="22" fill="#F5F5F7"/>
+  <rect x="20" y="20" width="840" height="54" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <rect x="36" y="33" width="28" height="28" rx="8" fill="#d97706"/>
+  <path d="M4 6L15 6M4 12L15 12M4 18L11 18M17 10L20 12L17 14" transform="translate(38 35) scale(1)" fill="none" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="76" y="46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#1D1D1F">Pagination Doctor</text>
+  <text x="76" y="62" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Unclamped Limit · Deep Offset · Tie-Breaker Gap · Batch Fan-Out · Hash DoS</text>
+  <rect x="716" y="34" width="128" height="26" rx="13" fill="#0071E3"/>
+  <text x="780" y="51" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">Audit Pagination</text>
+  <rect x="20" y="88" width="200" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="36" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Files</text>
+  <text x="36" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#1D1D1F" font-variant-numeric="tabular-nums">61</text>
+  <rect x="234" y="88" width="200" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="250" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Query Risks</text>
+  <text x="250" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#D70015" font-variant-numeric="tabular-nums">5</text>
+  <rect x="448" y="88" width="200" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="464" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Checks</text>
+  <text x="464" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600" fill="#0071E3" font-variant-numeric="tabular-nums">5 Rules Active</text>
+  <rect x="662" y="88" width="198" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="678" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Cursor</text>
+  <text x="678" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600" fill="#248A3D" font-variant-numeric="tabular-nums">HMAC Keyset</text>
+  <rect x="20" y="176" width="840" height="144" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="38" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#B25000">orders.ts:10:5 — PAGINATION_UNCLAMPED_USER_LIMIT (take: Number(req.query.limit))</text>
+  <text x="38" y="231" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#B25000">orders.ts:12:5 — PAGINATION_NONDETERMINISTIC_ORDER (orderBy: { createdAt: 'desc' })</text>
+  <text x="38" y="259" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#B25000">auth.ts:19:9 — PASSWORD_HASH_UNBOUNDED_INPUT_DOS (bcrypt.hash(req.body.password))</text>
+  <text x="38" y="287" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#248A3D">CURSOR READY — HMAC-SHA256 keyset · maxLimit=100 · maxBatch=100 · maxBytes=72</text>
+</svg>

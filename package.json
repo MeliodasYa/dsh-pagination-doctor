@@ -1,0 +1,70 @@
+{
+  "name": "dsh-pagination-doctor",
+  "version": "0.1.0",
+  "description": "Zero-token API pagination, batch fan-out & password-hash DoS auditor for JS/TS, Python and SQL: flags unclamped limit/take queries, deep OFFSET scans, non-deterministic timestamp ordering lacking tie-breakers, unbounded req.body array loops, and uncapped bcrypt/argon2 password bytes, plus a keyset cursor generator.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.mjs",
+    "client.js",
+    "cordis.patch.yml",
+    "screenshots.json",
+    "server/",
+    "assets/",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "./assets/icon-180.png",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "pagination",
+    "keyset-cursor",
+    "dos-protection",
+    "performance",
+    "security"
+  ],
+  "author": "MeliodasYa",
+  "license": "MIT",
+  "homepage": "https://github.com/MeliodasYa/dsh-pagination-doctor#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MeliodasYa/dsh-pagination-doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MeliodasYa/dsh-pagination-doctor/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "validate": "node scripts/validate.mjs",
+    "check": "npm run validate && npm test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
